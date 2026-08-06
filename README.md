@@ -1,15 +1,16 @@
-<h1 align="cleft">Hi 👋, My name is Guilherme Azevedo</h1>
-<h3 align="left">CS Student interested in ML and AI</h3>
+<h1 align="left">Hi 👋, I'm Guilherme Azevedo</h1>
+<h3 align="left">Data Engineer · CS student at UFLA</h3>
 
-<p align="left">
-</p>
+I work on public geospatial data at **Agência Zetta (UFLA)** — Airflow for ingestion,
+dbt over PostgreSQL/PostGIS for modeling. The platform is used by the Brazilian
+federal government.
 
-I've always been interested in Math and Computers and ever since becoming a CS student my interest has only grown, now I'm directing my efforts into becoming a data scientist
+**Currently**
+*   Building an Airflow DAG factory ingesting 17 public government datasets
+*   Cutting dbt/PostGIS build times — took one warehouse from 3h to 20min
 
-*   🌍  I'm based in Lavras - Minas Gerais
-*   ✉️  You can contact me at [guilhermeazevedo2212@gmail.com](mailto:guilhermeazevedo2212@gmail.com)
-*   🧠  I'm learning about Data Science and ML at the moment
+**Stack**
+Python · SQL · Airflow · dbt · PostgreSQL/PostGIS · PySpark · AWS · Docker
 
-<h3 align="left">Skills:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
+📍 Lavras, MG, Brazil · ☁️ AWS Certified Cloud Practitioner
+✉️ [guilhermeazevedo2212@gmail.com](mailto:guilhermeazevedo2212@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/guilherme-l-azevedo/)
