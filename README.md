@@ -6,8 +6,7 @@ dbt over PostgreSQL/PostGIS for modeling. The platform is used by the Brazilian
 federal government.
 
 **Currently**
-*   Building an Airflow DAG factory ingesting 17 public government datasets
-*   Cutting dbt/PostGIS build times — took one warehouse from 3h to 20min
+*   Building an Airflow DAG factory ingesting 36 public government datasets
 
 **Stack**
 Python · SQL · Airflow · dbt · PostgreSQL/PostGIS · PySpark · AWS · Docker
